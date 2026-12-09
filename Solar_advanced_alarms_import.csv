@@ -1,0 +1,2 @@
+Equipment,Item Name,Alarm Tag,Alarm Name,Cluster Name,Category,Alarm Desc,Delay,Help,Comment,Expression,Custom 1,Custom 2,Custom 3,Custom 4,Custom 5,Custom 6,Custom 7,Custom 8,Paging,Paging Group,Area,Privilege,Historize,Project,SEQUENCE,EDITCODE,LINKED,TAGGENLINK
+Plant,COMM_ALM,Plant_COMM_ALM,Modbus Communication Lost,Cluster1,,Communication lost with SOLARPLC,,,,StrToInt(Plant_COMM_STATE) = 16 OR StrToInt(Plant_COMM_STATE) = 32,,,,,,,,,,,,,,Solar PV Plant Monitoring,,,,
